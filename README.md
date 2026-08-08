@@ -170,6 +170,42 @@ Run all cells to reproduce the training pipeline.
 
 ---
 
+## Streamlit Deployment
+
+The trained NER model is deployed using **Streamlit**, providing a simple web interface for testing the model with custom text.
+
+The Streamlit application loads the saved Transformer model and tokenizer, then performs Named Entity Recognition on the entered text.
+
+### Run the Streamlit Application
+
+Make sure the required dependencies are installed:
+
+```bash
+pip install -r requirements.txt
+```
+
+Then run:
+
+```bash
+streamlit run app.py
+```
+
+The application will start locally and open in your default web browser.
+
+You can then enter custom text and use the trained NER model to detect named entities.
+
+### Example
+
+Input:
+
+```text
+Barack Obama visited Paris.
+```
+
+The application will display the detected entities and their corresponding labels.
+
+---
+
 ## Applications
 
 Named Entity Recognition can be used in:
@@ -194,8 +230,3 @@ Named Entity Recognition can be used in:
 - Export to ONNX
 - Real-time inference API
 
----
-
-## Author
-
-Developed as an NLP project using Hugging Face Transformers for Named Entity Recognition.
